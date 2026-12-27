@@ -1,0 +1,32 @@
+{
+  "name": "pebble-echo",
+  "author": "TheBart91",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Pebble Echo",
+    "uuid": "86050465-cd2b-4e21-ace7-052aa6751c73",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["emery"],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [],
+    "messageKeys": ["cmd", "text", "list", "sel", "state", "lang"],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true,
+          "targetPlatforms": null
+        },
+        { "type": "raw", "name": "SENT_SEQUENCE", "file": "data/sent_sequence.pdc" }
+      ]
+    }
+  }
+}

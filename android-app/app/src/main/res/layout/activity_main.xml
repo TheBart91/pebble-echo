@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stessa struttura di Pebble Mouse: intestazione, scheda di stato colorata, schede bianche. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false">
+
+    <!-- Larghezza: tutta su telefono, 520dp centrata su tablet (impostata dal codice). -->
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Intestazione -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/app_name"
+                android:textColor="@color/text"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Stato -->
+        <LinearLayout
+            android:id="@+id/statusCard"
+            style="@style/Card"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_status">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/statusIcon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_oval"
+                    android:gravity="center"
+                    android:importantForAccessibility="no"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/statusTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:lineSpacingMultiplier="1.15"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Visibili solo senza accesso -->
+            <LinearLayout
+                android:id="@+id/loginBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/btnLogin"
+                    style="@style/AccentButton"
+                    android:text="@string/btn_login" />
+
+                <TextView
+                    android:id="@+id/btnCountry"
+                    style="@style/TextButton"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Echo -->
+        <LinearLayout
+            android:id="@+id/echoCard"
+            style="@style/Card"
+            android:paddingBottom="8dp">
+
+            <TextView
+                style="@style/CardLabel"
+                android:layout_marginBottom="2dp"
+                android:text="@string/section_echo" />
+
+            <LinearLayout
+                android:id="@+id/echoList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/echoEmpty"
+                style="@style/Hint"
+                android:layout_marginVertical="8dp"
+                android:text="@string/echo_empty"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/btnRefresh"
+                style="@style/TextButton"
+                android:text="@string/btn_refresh" />
+        </LinearLayout>
+
+        <!-- Comandi sull'orologio -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardLabel"
+                android:layout_marginBottom="2dp"
+                android:text="@string/section_favs" />
+
+            <LinearLayout
+                android:id="@+id/favList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/favEdit"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_field"
+                    android:hint="@string/fav_hint"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences"
+                    android:maxLength="60"
+                    android:paddingHorizontal="12dp"
+                    android:textColor="@color/text"
+                    android:textColorHint="@color/text2"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/btnAdd"
+                    style="@style/TextButton"
+                    android:layout_marginStart="8dp"
+                    android:paddingHorizontal="8dp"
+                    android:text="@string/btn_add" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Hint"
+                android:layout_marginTop="10dp"
+                android:text="@string/favs_hint" />
+        </LinearLayout>
+
+        <!-- Opzioni dell'orologio -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardLabel"
+                android:text="@string/section_watch" />
+
+            <Switch
+                android:id="@+id/autoListen"
+                style="@style/SwitchRow"
+                android:text="@string/switch_listen" />
+
+            <TextView
+                style="@style/Hint"
+                android:text="@string/listen_hint" />
+        </LinearLayout>
+
+        <!-- Prova -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/CardLabel"
+                android:text="@string/section_try" />
+
+            <EditText
+                android:id="@+id/tryEdit"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_field"
+                android:hint="@string/try_hint"
+                android:imeOptions="actionSend"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences"
+                android:paddingHorizontal="12dp"
+                android:textColor="@color/text"
+                android:textColorHint="@color/text2"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/btnSend"
+                style="@style/AccentButton"
+                android:layout_marginTop="10dp"
+                android:text="@string/btn_send" />
+
+            <TextView
+                android:id="@+id/tryResult"
+                style="@style/Hint"
+                android:layout_marginTop="10dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Uso, account, avanzate -->
+        <LinearLayout
+            style="@style/Card"
+            android:layout_marginBottom="8dp"
+            android:paddingVertical="4dp">
+
+            <TextView
+                android:id="@+id/btnHelp"
+                style="@style/LinkRow"
+                android:text="@string/section_help" />
+
+            <TextView
+                android:id="@+id/helpBox"
+                style="@style/Hint"
+                android:paddingBottom="12dp"
+                android:text="@string/help_text"
+                android:visibility="gone" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider" />
+
+            <TextView
+                android:id="@+id/btnAccount"
+                style="@style/LinkRow" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

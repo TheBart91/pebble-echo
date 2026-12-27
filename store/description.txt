@@ -1,0 +1,22 @@
+Turn your Pebble into an Echo on your wrist.
+
+Say a command to the watch, or pick one of your favourites, and your Amazon Echo carries it out as if you had said it out loud: lights, plugs, thermostats, music, timers, questions… everything Alexa can do.
+
+I made it to control my smart home from the wrist WITHOUT Home Assistant, a Raspberry Pi or any other device at home: if you have an Echo, you already have everything you need. No server to set up, no account handed over to anyone.
+
+REQUIRES the free Pebble Echo Android app (Android 11+) on the paired phone, and an Amazon account with an Echo:
+https://github.com/TheBart91/pebble-echo/releases/latest
+Setup guide: https://github.com/TheBart91/pebble-echo
+
+Controls: SELECT or a tap on the screen = say a command, UP = favourite commands, DOWN = choose the Echo.
+Tip: turn on "Start already listening" in the Android app and put Pebble Echo on Quick Launch: one long press and you are talking to Alexa.
+
+Private: you sign in on Amazon's own page, the access stays only on your phone, no servers of mine, no data collected.
+
+Uses the same unofficial access as the Alexa app: if Amazon changes it, an update may be needed. Not affiliated with Amazon. Alexa and Echo are trademarks of Amazon.
+
+Free and open source (MIT). If you like it: https://ko-fi.com/thebart91
+
+---
+
+Trasforma il tuo Pebble in un Echo da polso: detta un comando o scegli un preferito e il tuo Echo lo esegue, luci e domotica comprese. L'ho creata per comandare la casa senza Home Assistant, Raspberry o altri dispositivi: basta l'Echo che hai già. Richiede l'app Android gratuita Pebble Echo (link sopra). Interfaccia in italiano se il telefono è in italiano.

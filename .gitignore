@@ -1,0 +1,16 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+
+# File compilati pronti da installare (si rigenerano)
+dist/
+
+# Pebble SDK
+pebble-app/build/
+
+Thumbs.db
+*.log

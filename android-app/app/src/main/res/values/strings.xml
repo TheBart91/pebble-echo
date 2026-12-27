@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pebble Echo</string>
+
+    <string name="st_login_title">Sign in to Amazon</string>
+    <string name="st_login_detail">Needed to control your Echo devices. You sign in on Amazon\'s own page: your password stays with Amazon.</string>
+    <string name="st_ready_title">Ready</string>
+    <string name="st_ready_detail">%1$s · Amazon %2$s\nOpen Pebble Echo on your watch.</string>
+    <string name="st_noecho_title">Pick an Echo</string>
+    <string name="st_noecho_detail">Choose below which Echo carries out the commands.</string>
+    <string name="btn_login">Sign in with Amazon</string>
+    <string name="btn_country">Amazon country: %1$s</string>
+    <string name="pick_country">Amazon country</string>
+
+    <string name="section_echo">Echo controlled from the watch</string>
+    <string name="echo_empty">No Echo found on this account.</string>
+    <string name="echo_offline">offline</string>
+    <string name="echo_online">online</string>
+    <string name="echo_in_use">in use</string>
+    <string name="btn_refresh">Refresh list</string>
+    <string name="refreshing">Loading…</string>
+
+    <string name="section_favs">Commands on the watch</string>
+    <string name="fav_hint">New command, e.g. turn on the lights</string>
+    <string name="btn_add">Add</string>
+    <string name="favs_hint">On the watch they open with UP. Tap one here to try it. Up to 12.</string>
+    <string name="favs_full">Up to 12 commands</string>
+
+    <string name="section_watch">On the watch</string>
+    <string name="switch_listen">Start already listening</string>
+    <string name="listen_hint">When Pebble Echo opens on the watch, dictation starts right away: say the command and it goes to the Echo. Handy with Quick Launch (hold a button on the watch).</string>
+    <string name="section_try">Try a command</string>
+    <string name="try_hint">e.g. what time is it</string>
+    <string name="btn_send">Send to the Echo</string>
+    <string name="sending">Sending…</string>
+    <string name="result_sent">“%1$s” sent to %2$s</string>
+
+    <string name="section_help">How to use it</string>
+    <string name="help_text">On the Pebble:\n• SELECT or a tap on the screen: say a command\n• UP: favourite commands\n• DOWN: choose the Echo\n\nThe Echo carries out the command as if you had said it, and answers out loud.\n\nPebble Echo uses the same unofficial access as the Alexa app: if Amazon changes it, the app may need an update.</string>
+    <string name="btn_logout">Sign out of Amazon</string>
+    <string name="logged_out">Signed out</string>
+
+    <!-- Testi per l'orologio (corti: GOTHIC_18_BOLD, due righe al massimo) -->
+    <string name="w_login">Sign in in the Pebble Echo app</string>
+    <string name="w_login_again">Sign in again in the app</string>
+    <string name="w_no_echo">Pick an Echo in the app</string>
+    <string name="w_sent">Sent to %1$s</string>
+    <string name="w_failed">Alexa didn\'t take the command</string>
+
+    <string-array name="default_favs">
+        <item>What time is it</item>
+        <item>What\'s the weather</item>
+        <item>Turn on the lights</item>
+        <item>Turn off the lights</item>
+        <item>Play some music</item>
+        <item>Stop</item>
+    </string-array>
+</resources>

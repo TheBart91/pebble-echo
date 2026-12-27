@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo nell'intestazione: come l'icona, in un riquadro azzurro arrotondato. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="260"
+    android:viewportHeight="260">
+    <path android:fillColor="@color/ic_launcher_bg"
+        android:pathData="M57,0 L203,0 A57,57 0 0,1 260,57 L260,203 A57,57 0 0,1 203,260 L57,260 A57,57 0 0,1 0,203 L0,57 A57,57 0 0,1 57,0 Z" />
+    <group android:translateX="-40" android:translateY="-69">
+        <path android:fillColor="#00000000" android:strokeColor="#000000" android:strokeWidth="32"
+            android:pathData="M158,272 L128,272 C108,272 96,262 96,242 C94.4,212.667 94.4,183.333 96,154 C96,134 108,124 128,124 C154,122.4 186,122.4 212,124 C232,124 244,134 244,154 C245.6,183.333 245.6,212.667 244,242 C244,262 232,272 212,272 L184,272" />
+        <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="12"
+            android:strokeLineJoin="round" android:pathData="M184,262 L184,282 L160.4,282 Z" />
+        <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="20"
+            android:pathData="M158,272 L128,272 C108,272 96,262 96,242 C94.4,212.667 94.4,183.333 96,154 C96,134 108,124 128,124 C154,122.4 186,122.4 212,124 C232,124 244,134 244,154 C245.6,183.333 245.6,212.667 244,242 C244,262 232,272 212,272 L184,272" />
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M184,262 L187.025,262.329 L187.025,281.631 L184,282 L160.4,282 Z" />
+        <path android:fillColor="#00000000" android:strokeColor="#000000" android:strokeWidth="7"
+            android:pathData="M154.629,255.998 L154.629,284.603" />
+        <path android:fillColor="#00000000" android:strokeColor="#000000" android:strokeWidth="4"
+            android:pathData="M173.494,286.025 L144.889,286.025" />
+    </group>
+</vector>
